@@ -1,0 +1,12 @@
+[
+{"id":1,"name":"Paragon Labs","industry":"Software","location":"Bengaluru, India","employees":124,"website":"https://paragon.example"},
+{"id":2,"name":"GreenFields Agro","industry":"Agriculture","location":"Hyderabad, India","employees":56,"website":"https://greenfields.example"},
+{"id":3,"name":"Astra Health","industry":"Healthcare","location":"Mumbai, India","employees":420,"website":"https://astra.example"},
+{"id":4,"name":"Nimbus Cloud","industry":"Cloud Services","location":"Bengaluru, India","employees":88,"website":"https://nimbus.example"},
+{"id":5,"name":"Urban Move","industry":"Logistics","location":"Delhi, India","employees":210,"website":"https://urbanmove.example"},
+{"id":6,"name":"FinPeak","industry":"Finance","location":"Chennai, India","employees":320,"website":"https://finpeak.example"},
+{"id":7,"name":"BrightEdu","industry":"EdTech","location":"Pune, India","employees":74,"website":"https://brightedu.example"},
+{"id":8,"name":"Solaris Energy","industry":"Energy","location":"Jaipur, India","employees":150,"website":"https://solaris.example"},
+{"id":9,"name":"PixelWave","industry":"Design","location":"Kochi, India","employees":26,"website":"https://pixelwave.example"},
+{"id":10,"name":"SecureNet","industry":"Cybersecurity","location":"Bengaluru, India","employees":95,"website":"https://securenet.example"}
+]
